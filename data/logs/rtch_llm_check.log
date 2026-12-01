@@ -1,0 +1,27 @@
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|##########| 100/100 [00:00<00:00, 1008.46it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 17268.14it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:   8%|8         | 32/393 [00:00<00:01, 269.37it/s]Loading weights:  15%|#5        | 59/393 [00:00<00:01, 225.53it/s]Loading weights:  21%|##        | 82/393 [00:00<00:01, 160.78it/s]Loading weights:  25%|##5       | 100/393 [00:00<00:01, 163.85it/s]Loading weights:  35%|###5      | 138/393 [00:00<00:01, 218.66it/s]Loading weights:  41%|####1     | 162/393 [00:00<00:01, 187.20it/s]Loading weights:  47%|####6     | 183/393 [00:01<00:01, 126.69it/s]Loading weights:  51%|#####     | 199/393 [00:01<00:01, 125.16it/s]Loading weights: 100%|##########| 393/393 [00:01<00:00, 294.35it/s]
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 4 s (3/5)
+Groq HTTP 429 : nouvel essai dans 8 s (4/5)
+Groq HTTP 429 : nouvel essai dans 16 s (5/5)
+RESULT {"q": "Que faire si le filtre hydraulique est colmaté ?", "s": 1.6, "status": "answered", "answer": "Si le filtre hydraulique est colmaté, le conducteur doit terminer sa mission et notifier la maintenance.", "found": true, "cites": [["P208-ERR3", 208], ["P208-ERR4", 208]], "invalid": [], "evidence": ["P208-ERR3", "P208-ERR4", "P175-T01", "P169-T01", "P176-IMG01", "P182-IMG01"]}
+RESULT ERROR Comment fonctionne le twistlock ? RateLimitError Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m8aa3n8femettmrmv3vq1h8t` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Used 2422, Requested 5764. Please try again in 10.165714285s. Need more tokens? Upgrade to
+Exception ignored in: <function QdrantClient.__del__ at 0x0000021902E14220>
+Traceback (most recent call last):
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\qdrant_client.py", line 172, in __del__
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\qdrant_client.py", line 181, in close
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\local\qdrant_local.py", line 113, in close
+ImportError: sys.meta_path is None, Python is likely shutting down
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights:  14%|#4        | 14/100 [00:00<00:00, 136.06it/s]Loading weights: 100%|##########| 100/100 [00:00<00:00, 771.91it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 11838.65it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:   1%|          | 2/393 [00:00<00:25, 15.52it/s]Loading weights:   2%|2         | 9/393 [00:00<00:08, 42.94it/s]Loading weights:   8%|7         | 30/393 [00:00<00:03, 105.71it/s]Loading weights:  12%|#1        | 46/393 [00:00<00:02, 117.70it/s]Loading weights:  15%|#4        | 58/393 [00:00<00:03, 109.75it/s]Loading weights:  18%|#7        | 70/393 [00:00<00:03, 105.16it/s]Loading weights:  21%|##        | 81/393 [00:00<00:03, 95.66it/s] Loading weights:  24%|##4       | 96/393 [00:00<00:02, 106.63it/s]Loading weights:  27%|##7       | 107/393 [00:01<00:02, 99.08it/s]Loading weights:  30%|###       | 118/393 [00:01<00:03, 87.91it/s]Loading weights:  33%|###3      | 131/393 [00:01<00:02, 97.75it/s]Loading weights:  36%|###6      | 142/393 [00:01<00:02, 92.34it/s]Loading weights:  39%|###8      | 152/393 [00:01<00:02, 92.41it/s]Loading weights: 100%|##########| 393/393 [00:01<00:00, 241.96it/s]
+RESULT {"q": "Comment fonctionne le twistlock ?", "s": 1.4, "status": "answered", "answer": "Le twistlock est un mécanisme ISO actionné et surveillé électro-hydrauliquement, situé à chaque coin du tophandler pour sécuriser ou libérer la charge. Il est contrôlé via un bouton de verrouillage/déverrouillage et un interrupteur de déverrouillage (override) sur la colonne de direction, avec des voyants lumineux (vert pour verrouillé, rouge pour déverrouillé, jaune pour alignement) pour indiquer son état.", "found": true, "cites": [["P066-T01", 66], ["P043-T01", 43], ["P030-T02", 30]], "invalid": [], "evidence": ["P150-T01", "P066-T01", "P043-T01", "P030-T02", "P058-IMG02", "P058-IMG01"]}
+Exception ignored in: <function QdrantClient.__del__ at 0x00000167A58F4220>
+Traceback (most recent call last):
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\qdrant_client.py", line 172, in __del__
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\qdrant_client.py", line 181, in close
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\local\qdrant_local.py", line 113, in close
+ImportError: sys.meta_path is None, Python is likely shutting down

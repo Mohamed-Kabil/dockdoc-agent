@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 18/100 [00:00<00:00, 158.40it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 521.55it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 11913.39it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:   3%|▎         | 11/393 [00:00<00:03, 99.66it/s]Loading weights:   8%|▊         | 32/393 [00:00<00:02, 150.21it/s]Loading weights:  15%|█▌        | 60/393 [00:00<00:01, 194.60it/s]Loading weights:  20%|██        | 80/393 [00:00<00:01, 163.52it/s]Loading weights:  25%|██▍       | 97/393 [00:00<00:02, 143.75it/s]Loading weights:  28%|██▊       | 112/393 [00:00<00:01, 144.42it/s]Loading weights:  32%|███▏      | 127/393 [00:00<00:02, 119.43it/s]Loading weights:  36%|███▌      | 141/393 [00:01<00:02, 121.41it/s]Loading weights:  40%|████      | 159/393 [00:01<00:01, 135.48it/s]Loading weights:  44%|████▍     | 174/393 [00:01<00:01, 136.60it/s]Loading weights:  48%|████▊     | 189/393 [00:01<00:01, 124.30it/s]Loading weights: 100%|██████████| 393/393 [00:01<00:00, 263.41it/s]
+OK  status=answered              cité=[3] attendu=[3] retrieval=True p_ok=True retries=1 422s | Que signifie MPIO ?
+OK  status=answered              cité=[5] attendu=[5] retrieval=True p_ok=True retries=2 297s | Quel est le sens de AL-01 ?
+KO  status=answered              cité=[5] attendu=[5] retrieval=True p_ok=True retries=2 385s | Le voyant orange est allumé : quelle est la cause ?
+KO  status=answered              cité=[] attendu=[] retrieval=None p_ok=None retries=2 493s | Comment remplacer un disque défaillant ?
+KO  status=needs_clarification   cité=[] attendu=[] retrieval=None p_ok=None retries=0 42s | Quel est le rôle des deux fabrics ?
+
+statut correct : 2/5 | page citée correcte : 3/3 | page attendue dans les preuves : 3/3 | questions avec retry : 4
+durée : 27 min
+Exception ignored in: <function QdrantClient.__del__ at 0x0000018C0811F6A0>
+Traceback (most recent call last):
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\qdrant_client.py", line 172, in __del__
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\qdrant_client.py", line 181, in close
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\local\qdrant_local.py", line 113, in close
+ImportError: sys.meta_path is None, Python is likely shutting down

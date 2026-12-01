@@ -1,0 +1,1090 @@
+2026-11-27 23:41:52,285 Processing request of type CallToolRequest
+2026-11-27 23:41:52,287 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-27 23:41:52,441 Processing request of type ListToolsRequest
+2026-11-27 23:41:56,694 Processing request of type CallToolRequest
+2026-11-27 23:41:56,695 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-27 23:41:56,724 Processing request of type ListToolsRequest
+2026-11-27 23:41:59,593 Processing request of type CallToolRequest
+2026-11-27 23:41:59,594 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-27 23:41:59,600 Processing request of type ListToolsRequest
+2026-11-27 23:42:02,163 Processing request of type CallToolRequest
+2026-11-27 23:42:02,164 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-27 23:42:04,540 Processing request of type CallToolRequest
+2026-11-27 23:42:04,541 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-27 23:42:04,550 Processing request of type ListToolsRequest
+2026-11-28 00:07:26,531 Processing request of type CallToolRequest
+2026-11-28 00:07:26,532 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:07:26,620 Processing request of type ListToolsRequest
+2026-11-28 00:07:28,350 Processing request of type CallToolRequest
+2026-11-28 00:07:28,351 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:07:28,355 Processing request of type ListToolsRequest
+2026-11-28 00:07:30,066 Processing request of type CallToolRequest
+2026-11-28 00:07:30,067 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-28 00:07:30,082 Processing request of type ListToolsRequest
+2026-11-28 00:07:31,520 Processing request of type CallToolRequest
+2026-11-28 00:07:31,520 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:07:31,525 Processing request of type ListToolsRequest
+2026-11-28 00:07:33,182 Processing request of type CallToolRequest
+2026-11-28 00:07:33,182 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:07:33,306 Processing request of type ListToolsRequest
+2026-11-28 00:07:35,035 Processing request of type CallToolRequest
+2026-11-28 00:07:35,036 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:07:35,041 Processing request of type ListToolsRequest
+2026-11-28 00:07:37,044 Processing request of type CallToolRequest
+2026-11-28 00:07:37,045 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 00:07:38,574 Processing request of type CallToolRequest
+2026-11-28 00:07:38,575 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-28 00:07:40,091 Processing request of type CallToolRequest
+2026-11-28 00:07:40,091 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 00:07:41,817 Processing request of type CallToolRequest
+2026-11-28 00:07:41,818 Processing request of type CallToolRequest
+2026-11-28 00:07:41,818 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 00:07:41,819 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 00:07:41,840 Processing request of type ListToolsRequest
+2026-11-28 00:07:41,851 Processing request of type ListToolsRequest
+2026-11-28 00:07:43,692 Processing request of type CallToolRequest
+2026-11-28 00:07:43,693 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:07:43,698 Processing request of type ListToolsRequest
+2026-11-28 00:07:45,093 Processing request of type CallToolRequest
+2026-11-28 00:07:45,094 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:07:45,100 Processing request of type ListToolsRequest
+2026-11-28 00:07:46,716 Processing request of type CallToolRequest
+2026-11-28 00:07:46,717 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:07:46,723 Processing request of type ListToolsRequest
+2026-11-28 00:07:48,364 Processing request of type CallToolRequest
+2026-11-28 00:07:48,365 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:07:48,368 Processing request of type ListToolsRequest
+2026-11-28 00:07:49,873 Processing request of type CallToolRequest
+2026-11-28 00:07:49,874 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:07:49,980 Processing request of type ListToolsRequest
+2026-11-28 00:07:51,830 Processing request of type CallToolRequest
+2026-11-28 00:07:51,831 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:07:51,840 Processing request of type ListToolsRequest
+2026-11-28 00:07:53,635 Processing request of type CallToolRequest
+2026-11-28 00:07:53,636 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:07:53,643 Processing request of type ListToolsRequest
+2026-11-28 00:08:19,994 Processing request of type CallToolRequest
+2026-11-28 00:08:19,995 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:08:20,109 Processing request of type ListToolsRequest
+2026-11-28 00:08:21,577 Processing request of type CallToolRequest
+2026-11-28 00:08:21,578 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:08:21,583 Processing request of type ListToolsRequest
+2026-11-28 00:08:23,061 Processing request of type CallToolRequest
+2026-11-28 00:08:23,062 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-28 00:08:23,075 Processing request of type ListToolsRequest
+2026-11-28 00:08:24,672 Processing request of type CallToolRequest
+2026-11-28 00:08:24,672 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:08:24,678 Processing request of type ListToolsRequest
+2026-11-28 00:08:26,316 Processing request of type CallToolRequest
+2026-11-28 00:08:26,317 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:08:26,401 Processing request of type ListToolsRequest
+2026-11-28 00:08:27,991 Processing request of type CallToolRequest
+2026-11-28 00:08:27,992 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:08:27,996 Processing request of type ListToolsRequest
+2026-11-28 00:08:29,701 Processing request of type CallToolRequest
+2026-11-28 00:08:29,702 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 00:08:31,474 Processing request of type CallToolRequest
+2026-11-28 00:08:31,475 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-28 00:08:33,050 Processing request of type CallToolRequest
+2026-11-28 00:08:33,052 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 00:08:34,878 Processing request of type CallToolRequest
+2026-11-28 00:08:34,879 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 00:08:34,896 Processing request of type ListToolsRequest
+2026-11-28 00:08:34,897 Processing request of type CallToolRequest
+2026-11-28 00:08:34,898 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 00:08:34,905 Processing request of type ListToolsRequest
+2026-11-28 00:08:37,026 Processing request of type CallToolRequest
+2026-11-28 00:08:37,027 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:08:37,034 Processing request of type ListToolsRequest
+2026-11-28 00:08:38,578 Processing request of type CallToolRequest
+2026-11-28 00:08:38,579 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:08:38,584 Processing request of type ListToolsRequest
+2026-11-28 00:08:40,162 Processing request of type CallToolRequest
+2026-11-28 00:08:40,162 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:08:40,166 Processing request of type ListToolsRequest
+2026-11-28 00:08:41,603 Processing request of type CallToolRequest
+2026-11-28 00:08:41,604 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:08:41,606 Processing request of type ListToolsRequest
+2026-11-28 00:08:43,092 Processing request of type CallToolRequest
+2026-11-28 00:08:43,093 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:08:43,189 Processing request of type ListToolsRequest
+2026-11-28 00:08:44,630 Processing request of type CallToolRequest
+2026-11-28 00:08:44,632 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:08:44,641 Processing request of type ListToolsRequest
+2026-11-28 00:08:46,439 Processing request of type CallToolRequest
+2026-11-28 00:08:46,440 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 00:08:46,447 Processing request of type ListToolsRequest
+2026-11-28 05:59:39,770 Processing request of type CallToolRequest
+2026-11-28 05:59:39,772 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 05:59:39,832 Processing request of type ListToolsRequest
+2026-11-28 05:59:41,710 Processing request of type CallToolRequest
+2026-11-28 05:59:41,711 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 05:59:41,715 Processing request of type ListToolsRequest
+2026-11-28 05:59:43,310 Processing request of type CallToolRequest
+2026-11-28 05:59:43,311 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-28 05:59:43,320 Processing request of type ListToolsRequest
+2026-11-28 05:59:44,669 Processing request of type CallToolRequest
+2026-11-28 05:59:44,669 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 05:59:44,674 Processing request of type ListToolsRequest
+2026-11-28 05:59:46,282 Processing request of type CallToolRequest
+2026-11-28 05:59:46,283 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 05:59:46,326 Processing request of type ListToolsRequest
+2026-11-28 06:02:39,168 Processing request of type CallToolRequest
+2026-11-28 06:02:39,170 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:02:39,182 Processing request of type ListToolsRequest
+2026-11-28 06:09:48,017 Processing request of type CallToolRequest
+2026-11-28 06:09:48,018 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:24:06,972 Processing request of type CallToolRequest
+2026-11-28 06:24:06,973 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:24:09,877 Processing request of type CallToolRequest
+2026-11-28 06:24:09,877 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:24:13,823 Processing request of type CallToolRequest
+2026-11-28 06:24:13,824 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:24:13,828 Processing request of type CallToolRequest
+2026-11-28 06:24:13,829 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:24:13,852 Processing request of type ListToolsRequest
+2026-11-28 06:24:13,865 Processing request of type ListToolsRequest
+2026-11-28 06:24:16,435 Processing request of type CallToolRequest
+2026-11-28 06:24:16,436 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:24:16,446 Processing request of type ListToolsRequest
+2026-11-28 06:24:18,904 Processing request of type CallToolRequest
+2026-11-28 06:24:18,905 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:24:18,909 Processing request of type ListToolsRequest
+2026-11-28 06:24:21,207 Processing request of type CallToolRequest
+2026-11-28 06:24:21,208 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:24:21,212 Processing request of type ListToolsRequest
+2026-11-28 06:24:23,868 Processing request of type CallToolRequest
+2026-11-28 06:24:23,869 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:24:23,873 Processing request of type ListToolsRequest
+2026-11-28 06:24:26,153 Processing request of type CallToolRequest
+2026-11-28 06:24:26,154 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:24:26,237 Processing request of type ListToolsRequest
+2026-11-28 06:24:28,668 Processing request of type CallToolRequest
+2026-11-28 06:24:28,668 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:24:28,675 Processing request of type ListToolsRequest
+2026-11-28 06:24:31,043 Processing request of type CallToolRequest
+2026-11-28 06:24:31,044 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:24:31,049 Processing request of type ListToolsRequest
+2026-11-28 06:39:43,138 Processing request of type CallToolRequest
+2026-11-28 06:39:43,139 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:39:43,226 Processing request of type ListToolsRequest
+2026-11-28 06:39:44,794 Processing request of type CallToolRequest
+2026-11-28 06:39:44,795 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:39:44,800 Processing request of type ListToolsRequest
+2026-11-28 06:39:46,467 Processing request of type CallToolRequest
+2026-11-28 06:39:46,468 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-28 06:39:46,483 Processing request of type ListToolsRequest
+2026-11-28 06:39:48,217 Processing request of type CallToolRequest
+2026-11-28 06:39:48,218 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:39:48,222 Processing request of type ListToolsRequest
+2026-11-28 06:39:50,180 Processing request of type CallToolRequest
+2026-11-28 06:39:50,181 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:39:50,269 Processing request of type ListToolsRequest
+2026-11-28 06:39:51,978 Processing request of type CallToolRequest
+2026-11-28 06:39:51,978 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:39:51,984 Processing request of type ListToolsRequest
+2026-11-28 06:39:53,753 Processing request of type CallToolRequest
+2026-11-28 06:39:53,754 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:39:55,211 Processing request of type CallToolRequest
+2026-11-28 06:39:55,212 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:39:56,880 Processing request of type CallToolRequest
+2026-11-28 06:39:56,880 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:39:58,504 Processing request of type CallToolRequest
+2026-11-28 06:39:58,504 Processing request of type CallToolRequest
+2026-11-28 06:39:58,505 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:39:58,505 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:39:58,519 Processing request of type ListToolsRequest
+2026-11-28 06:39:58,520 Processing request of type ListToolsRequest
+2026-11-28 06:40:00,505 Processing request of type CallToolRequest
+2026-11-28 06:40:00,507 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:40:00,515 Processing request of type ListToolsRequest
+2026-11-28 06:40:02,335 Processing request of type CallToolRequest
+2026-11-28 06:40:02,336 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:40:02,340 Processing request of type ListToolsRequest
+2026-11-28 06:40:04,291 Processing request of type CallToolRequest
+2026-11-28 06:40:04,292 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:40:04,299 Processing request of type ListToolsRequest
+2026-11-28 06:40:05,976 Processing request of type CallToolRequest
+2026-11-28 06:40:05,977 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:40:05,982 Processing request of type ListToolsRequest
+2026-11-28 06:40:07,834 Processing request of type CallToolRequest
+2026-11-28 06:40:07,834 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:40:07,910 Processing request of type ListToolsRequest
+2026-11-28 06:40:10,184 Processing request of type CallToolRequest
+2026-11-28 06:40:10,185 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:40:10,194 Processing request of type ListToolsRequest
+2026-11-28 06:40:12,038 Processing request of type CallToolRequest
+2026-11-28 06:40:12,039 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:40:12,046 Processing request of type ListToolsRequest
+2026-11-28 06:40:42,791 Processing request of type CallToolRequest
+2026-11-28 06:40:42,791 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:40:42,896 Processing request of type ListToolsRequest
+2026-11-28 06:40:44,871 Processing request of type CallToolRequest
+2026-11-28 06:40:44,871 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:40:44,878 Processing request of type ListToolsRequest
+2026-11-28 06:40:46,788 Processing request of type CallToolRequest
+2026-11-28 06:40:46,790 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-28 06:40:46,812 Processing request of type ListToolsRequest
+2026-11-28 06:40:48,687 Processing request of type CallToolRequest
+2026-11-28 06:40:48,688 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:40:48,699 Processing request of type ListToolsRequest
+2026-11-28 06:40:50,678 Processing request of type CallToolRequest
+2026-11-28 06:40:50,679 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:40:50,782 Processing request of type ListToolsRequest
+2026-11-28 06:40:52,644 Processing request of type CallToolRequest
+2026-11-28 06:40:52,645 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:40:52,655 Processing request of type ListToolsRequest
+2026-11-28 06:40:54,538 Processing request of type CallToolRequest
+2026-11-28 06:40:54,539 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:40:56,293 Processing request of type CallToolRequest
+2026-11-28 06:40:56,293 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:40:58,023 Processing request of type CallToolRequest
+2026-11-28 06:40:58,024 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:41:00,263 Processing request of type CallToolRequest
+2026-11-28 06:41:00,264 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:41:00,266 Processing request of type CallToolRequest
+2026-11-28 06:41:00,268 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 06:41:00,300 Processing request of type ListToolsRequest
+2026-11-28 06:41:00,306 Processing request of type ListToolsRequest
+2026-11-28 06:41:02,279 Processing request of type CallToolRequest
+2026-11-28 06:41:02,279 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:41:02,283 Processing request of type ListToolsRequest
+2026-11-28 06:41:04,021 Processing request of type CallToolRequest
+2026-11-28 06:41:04,022 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:41:04,027 Processing request of type ListToolsRequest
+2026-11-28 06:41:05,940 Processing request of type CallToolRequest
+2026-11-28 06:41:05,942 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:41:05,949 Processing request of type ListToolsRequest
+2026-11-28 06:41:07,831 Processing request of type CallToolRequest
+2026-11-28 06:41:07,831 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:41:07,834 Processing request of type ListToolsRequest
+2026-11-28 06:41:09,921 Processing request of type CallToolRequest
+2026-11-28 06:41:09,922 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:41:10,037 Processing request of type ListToolsRequest
+2026-11-28 06:41:11,804 Processing request of type CallToolRequest
+2026-11-28 06:41:11,805 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:41:11,815 Processing request of type ListToolsRequest
+2026-11-28 06:41:13,882 Processing request of type CallToolRequest
+2026-11-28 06:41:13,883 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 06:41:13,887 Processing request of type ListToolsRequest
+2026-11-28 09:48:35,456 Processing request of type CallToolRequest
+2026-11-28 09:48:35,457 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 09:48:35,544 Processing request of type ListToolsRequest
+2026-11-28 09:48:37,293 Processing request of type CallToolRequest
+2026-11-28 09:48:37,294 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 09:48:37,299 Processing request of type ListToolsRequest
+2026-11-28 09:48:38,779 Processing request of type CallToolRequest
+2026-11-28 09:48:38,780 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-28 09:48:38,795 Processing request of type ListToolsRequest
+2026-11-28 09:48:40,249 Processing request of type CallToolRequest
+2026-11-28 09:48:40,250 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 09:48:40,254 Processing request of type ListToolsRequest
+2026-11-28 09:48:41,685 Processing request of type CallToolRequest
+2026-11-28 09:48:41,685 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 09:48:41,725 Processing request of type ListToolsRequest
+2026-11-28 09:48:43,249 Processing request of type CallToolRequest
+2026-11-28 09:48:43,252 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 09:48:43,265 Processing request of type ListToolsRequest
+2026-11-28 09:48:44,888 Processing request of type CallToolRequest
+2026-11-28 09:48:44,889 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 09:48:46,619 Processing request of type CallToolRequest
+2026-11-28 09:48:46,620 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-28 09:48:48,355 Processing request of type CallToolRequest
+2026-11-28 09:48:48,356 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 09:48:49,908 Processing request of type CallToolRequest
+2026-11-28 09:48:49,908 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 09:48:49,908 Processing request of type CallToolRequest
+2026-11-28 09:48:49,909 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 09:48:49,916 Processing request of type ListToolsRequest
+2026-11-28 09:48:49,918 Processing request of type ListToolsRequest
+2026-11-28 09:48:51,575 Processing request of type CallToolRequest
+2026-11-28 09:48:51,576 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 09:48:51,581 Processing request of type ListToolsRequest
+2026-11-28 09:48:53,196 Processing request of type CallToolRequest
+2026-11-28 09:48:53,197 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 09:48:53,202 Processing request of type ListToolsRequest
+2026-11-28 09:48:54,687 Processing request of type CallToolRequest
+2026-11-28 09:48:54,688 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 09:48:54,694 Processing request of type ListToolsRequest
+2026-11-28 09:48:56,327 Processing request of type CallToolRequest
+2026-11-28 09:48:56,328 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 09:48:56,332 Processing request of type ListToolsRequest
+2026-11-28 09:48:58,223 Processing request of type CallToolRequest
+2026-11-28 09:48:58,224 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 09:48:58,269 Processing request of type ListToolsRequest
+2026-11-28 09:48:59,777 Processing request of type CallToolRequest
+2026-11-28 09:48:59,778 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 09:48:59,786 Processing request of type ListToolsRequest
+2026-11-28 09:49:01,515 Processing request of type CallToolRequest
+2026-11-28 09:49:01,516 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 09:49:01,519 Processing request of type ListToolsRequest
+2026-11-28 10:42:51,604 Processing request of type CallToolRequest
+2026-11-28 10:42:51,606 actor=eval tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 10:42:52,013 Processing request of type ListToolsRequest
+2026-11-28 10:42:56,045 Processing request of type CallToolRequest
+2026-11-28 10:42:56,046 actor=eval tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 10:42:56,061 Processing request of type ListToolsRequest
+2026-11-28 10:46:59,500 Processing request of type CallToolRequest
+2026-11-28 10:46:59,502 actor=eval tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 10:46:59,515 Processing request of type ListToolsRequest
+2026-11-28 10:47:03,622 Processing request of type CallToolRequest
+2026-11-28 10:47:03,624 actor=eval tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 10:47:03,633 Processing request of type ListToolsRequest
+2026-11-28 10:54:32,064 Processing request of type CallToolRequest
+2026-11-28 10:54:32,066 actor=eval tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 10:54:32,088 Processing request of type ListToolsRequest
+2026-11-28 10:54:36,124 Processing request of type CallToolRequest
+2026-11-28 10:54:36,126 actor=eval tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 10:54:36,134 Processing request of type ListToolsRequest
+2026-11-28 11:07:11,766 Processing request of type CallToolRequest
+2026-11-28 11:07:11,768 actor=technicien-b23b383f tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:07:11,997 Processing request of type ListToolsRequest
+2026-11-28 11:07:16,965 Processing request of type CallToolRequest
+2026-11-28 11:07:16,966 actor=technicien-b23b383f tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:07:16,982 Processing request of type ListToolsRequest
+2026-11-28 11:09:43,984 Processing request of type CallToolRequest
+2026-11-28 11:09:43,987 actor=technicien-b23b383f tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'Quel antécédent concerne le contrôleur B ?', 'description': 'Controleur B\nRéférences : P07-TAB01-R4 (p.7), MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-28 11:09:44,022 Processing request of type ListToolsRequest
+2026-11-28 11:22:40,294 Processing request of type CallToolRequest
+2026-11-28 11:22:40,295 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:22:40,402 Processing request of type ListToolsRequest
+2026-11-28 11:22:42,758 Processing request of type CallToolRequest
+2026-11-28 11:22:42,758 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:22:42,765 Processing request of type ListToolsRequest
+2026-11-28 11:22:45,197 Processing request of type CallToolRequest
+2026-11-28 11:22:45,198 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-28 11:22:45,216 Processing request of type ListToolsRequest
+2026-11-28 11:22:47,462 Processing request of type CallToolRequest
+2026-11-28 11:22:47,463 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:22:47,472 Processing request of type ListToolsRequest
+2026-11-28 11:22:49,713 Processing request of type CallToolRequest
+2026-11-28 11:22:49,713 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:22:49,772 Processing request of type ListToolsRequest
+2026-11-28 11:22:51,832 Processing request of type CallToolRequest
+2026-11-28 11:22:51,833 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:22:51,840 Processing request of type ListToolsRequest
+2026-11-28 11:22:54,081 Processing request of type CallToolRequest
+2026-11-28 11:22:54,081 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 11:22:56,203 Processing request of type CallToolRequest
+2026-11-28 11:22:56,204 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-28 11:22:58,387 Processing request of type CallToolRequest
+2026-11-28 11:22:58,388 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 11:23:00,968 Processing request of type CallToolRequest
+2026-11-28 11:23:00,969 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 11:23:00,969 Processing request of type CallToolRequest
+2026-11-28 11:23:00,971 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-28 11:23:00,985 Processing request of type ListToolsRequest
+2026-11-28 11:23:00,995 Processing request of type ListToolsRequest
+2026-11-28 11:23:03,533 Processing request of type CallToolRequest
+2026-11-28 11:23:03,534 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:23:03,540 Processing request of type ListToolsRequest
+2026-11-28 11:23:05,838 Processing request of type CallToolRequest
+2026-11-28 11:23:05,839 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:23:05,843 Processing request of type ListToolsRequest
+2026-11-28 11:23:08,488 Processing request of type CallToolRequest
+2026-11-28 11:23:08,489 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:23:08,495 Processing request of type ListToolsRequest
+2026-11-28 11:23:11,037 Processing request of type CallToolRequest
+2026-11-28 11:23:11,038 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:23:11,076 Processing request of type ListToolsRequest
+2026-11-28 11:23:13,824 Processing request of type CallToolRequest
+2026-11-28 11:23:13,825 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:23:13,900 Processing request of type ListToolsRequest
+2026-11-28 11:23:16,528 Processing request of type CallToolRequest
+2026-11-28 11:23:16,529 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:23:16,538 Processing request of type ListToolsRequest
+2026-11-28 11:23:19,056 Processing request of type CallToolRequest
+2026-11-28 11:23:19,057 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 11:23:19,066 Processing request of type ListToolsRequest
+2026-11-28 12:06:50,849 Processing request of type CallToolRequest
+2026-11-28 12:06:50,850 actor=technicien-42b90180 tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 12:06:50,866 Processing request of type ListToolsRequest
+2026-11-28 12:06:52,818 Processing request of type CallToolRequest
+2026-11-28 12:06:52,818 actor=technicien-42b90180 tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 12:06:52,823 Processing request of type ListToolsRequest
+2026-11-28 14:15:31,494 Processing request of type CallToolRequest
+2026-11-28 14:15:31,495 actor=technicien-5f151de6 tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 14:15:31,501 Processing request of type ListToolsRequest
+2026-11-28 14:15:33,335 Processing request of type CallToolRequest
+2026-11-28 14:15:33,335 actor=technicien-5f151de6 tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-28 14:15:33,338 Processing request of type ListToolsRequest
+2026-11-29 12:18:17,184 Processing request of type CallToolRequest
+2026-11-29 12:18:17,186 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:18:17,390 Processing request of type ListToolsRequest
+2026-11-29 12:18:22,600 Processing request of type CallToolRequest
+2026-11-29 12:18:22,601 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:18:22,613 Processing request of type ListToolsRequest
+2026-11-29 12:18:26,918 Processing request of type CallToolRequest
+2026-11-29 12:18:26,920 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-29 12:18:26,944 Processing request of type ListToolsRequest
+2026-11-29 12:18:31,494 Processing request of type CallToolRequest
+2026-11-29 12:18:31,496 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:18:31,512 Processing request of type ListToolsRequest
+2026-11-29 12:18:35,736 Processing request of type CallToolRequest
+2026-11-29 12:18:35,738 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:18:35,889 Processing request of type ListToolsRequest
+2026-11-29 12:18:40,224 Processing request of type CallToolRequest
+2026-11-29 12:18:40,226 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:18:40,237 Processing request of type ListToolsRequest
+2026-11-29 12:18:44,585 Processing request of type CallToolRequest
+2026-11-29 12:18:44,587 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:18:48,281 Processing request of type CallToolRequest
+2026-11-29 12:18:48,282 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:18:52,439 Processing request of type CallToolRequest
+2026-11-29 12:18:52,441 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:18:57,001 Processing request of type CallToolRequest
+2026-11-29 12:18:57,002 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:18:57,032 Processing request of type ListToolsRequest
+2026-11-29 12:18:57,036 Processing request of type CallToolRequest
+2026-11-29 12:18:57,038 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:18:57,051 Processing request of type ListToolsRequest
+2026-11-29 12:19:01,217 Processing request of type CallToolRequest
+2026-11-29 12:19:01,218 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:19:01,231 Processing request of type ListToolsRequest
+2026-11-29 12:19:05,529 Processing request of type CallToolRequest
+2026-11-29 12:19:05,529 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:19:05,533 Processing request of type ListToolsRequest
+2026-11-29 12:19:09,351 Processing request of type CallToolRequest
+2026-11-29 12:19:09,352 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:19:09,358 Processing request of type ListToolsRequest
+2026-11-29 12:19:16,060 Processing request of type CallToolRequest
+2026-11-29 12:19:16,061 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:19:16,071 Processing request of type ListToolsRequest
+2026-11-29 12:19:20,898 Processing request of type CallToolRequest
+2026-11-29 12:19:20,900 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:19:21,065 Processing request of type ListToolsRequest
+2026-11-29 12:19:25,632 Processing request of type CallToolRequest
+2026-11-29 12:19:25,633 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:19:25,662 Processing request of type ListToolsRequest
+2026-11-29 12:19:29,752 Processing request of type CallToolRequest
+2026-11-29 12:19:29,754 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:19:29,763 Processing request of type ListToolsRequest
+2026-11-29 12:20:40,173 Processing request of type CallToolRequest
+2026-11-29 12:20:40,174 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:20:40,325 Processing request of type ListToolsRequest
+2026-11-29 12:20:44,434 Processing request of type CallToolRequest
+2026-11-29 12:20:44,436 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:20:44,448 Processing request of type ListToolsRequest
+2026-11-29 12:20:48,845 Processing request of type CallToolRequest
+2026-11-29 12:20:48,851 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-29 12:20:48,887 Processing request of type ListToolsRequest
+2026-11-29 12:20:53,050 Processing request of type CallToolRequest
+2026-11-29 12:20:53,052 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:20:53,064 Processing request of type ListToolsRequest
+2026-11-29 12:20:58,007 Processing request of type CallToolRequest
+2026-11-29 12:20:58,010 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:20:58,212 Processing request of type ListToolsRequest
+2026-11-29 12:21:03,131 Processing request of type CallToolRequest
+2026-11-29 12:21:03,132 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:21:03,149 Processing request of type ListToolsRequest
+2026-11-29 12:21:07,865 Processing request of type CallToolRequest
+2026-11-29 12:21:07,867 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:21:12,593 Processing request of type CallToolRequest
+2026-11-29 12:21:12,596 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:21:16,667 Processing request of type CallToolRequest
+2026-11-29 12:21:16,669 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:21:21,343 Processing request of type CallToolRequest
+2026-11-29 12:21:21,345 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:21:21,346 Processing request of type CallToolRequest
+2026-11-29 12:21:21,348 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:21:21,369 Processing request of type ListToolsRequest
+2026-11-29 12:21:21,386 Processing request of type ListToolsRequest
+2026-11-29 12:21:25,741 Processing request of type CallToolRequest
+2026-11-29 12:21:25,744 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:21:25,759 Processing request of type ListToolsRequest
+2026-11-29 12:21:29,914 Processing request of type CallToolRequest
+2026-11-29 12:21:29,916 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:21:29,921 Processing request of type ListToolsRequest
+2026-11-29 12:21:34,170 Processing request of type CallToolRequest
+2026-11-29 12:21:34,171 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:21:34,183 Processing request of type ListToolsRequest
+2026-11-29 12:21:38,240 Processing request of type CallToolRequest
+2026-11-29 12:21:38,242 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:21:38,252 Processing request of type ListToolsRequest
+2026-11-29 12:21:41,924 Processing request of type CallToolRequest
+2026-11-29 12:21:41,925 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:21:42,068 Processing request of type ListToolsRequest
+2026-11-29 12:21:46,178 Processing request of type CallToolRequest
+2026-11-29 12:21:46,179 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:21:46,191 Processing request of type ListToolsRequest
+2026-11-29 12:21:50,102 Processing request of type CallToolRequest
+2026-11-29 12:21:50,103 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:21:50,114 Processing request of type ListToolsRequest
+2026-11-29 12:26:38,337 Processing request of type CallToolRequest
+2026-11-29 12:26:38,339 actor=eval tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:26:38,566 Processing request of type ListToolsRequest
+2026-11-29 12:26:44,068 Processing request of type CallToolRequest
+2026-11-29 12:26:44,069 actor=eval tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:26:44,080 Processing request of type ListToolsRequest
+2026-11-29 12:39:11,150 Processing request of type CallToolRequest
+2026-11-29 12:39:11,152 actor=eval tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:39:11,162 Processing request of type ListToolsRequest
+2026-11-29 12:39:14,674 Processing request of type CallToolRequest
+2026-11-29 12:39:14,675 actor=eval tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:39:14,684 Processing request of type ListToolsRequest
+2026-11-29 12:39:49,013 Processing request of type CallToolRequest
+2026-11-29 12:39:49,015 actor=eval tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:39:49,025 Processing request of type ListToolsRequest
+2026-11-29 12:39:52,499 Processing request of type CallToolRequest
+2026-11-29 12:39:52,501 actor=eval tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:39:52,510 Processing request of type ListToolsRequest
+2026-11-29 12:40:11,982 Processing request of type CallToolRequest
+2026-11-29 12:40:11,985 actor=eval tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'Quel antécédent concerne le disque B03 ?', 'description': "L'antécédent concernant le disque B03 est le ticket INC-117 du 2026-10-02, notant une pré-alerte et un examen du groupe de protection.\nRéférences : P07-TAB01-R2 (p.7), MCP-get_equipment_history", 'approval_token': '***'}
+2026-11-29 12:40:12,011 Processing request of type ListToolsRequest
+2026-11-29 12:40:39,042 Processing request of type CallToolRequest
+2026-11-29 12:40:39,042 actor=eval tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:40:39,048 Processing request of type ListToolsRequest
+2026-11-29 12:40:42,322 Processing request of type CallToolRequest
+2026-11-29 12:40:42,324 actor=eval tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:40:42,332 Processing request of type ListToolsRequest
+2026-11-29 12:55:13,778 Processing request of type CallToolRequest
+2026-11-29 12:55:13,781 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:55:13,896 Processing request of type ListToolsRequest
+2026-11-29 12:55:17,826 Processing request of type CallToolRequest
+2026-11-29 12:55:17,827 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:55:17,840 Processing request of type ListToolsRequest
+2026-11-29 12:55:22,359 Processing request of type CallToolRequest
+2026-11-29 12:55:22,360 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-29 12:55:22,384 Processing request of type ListToolsRequest
+2026-11-29 12:55:25,204 Processing request of type CallToolRequest
+2026-11-29 12:55:25,204 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:55:25,219 Processing request of type ListToolsRequest
+2026-11-29 12:55:27,104 Processing request of type CallToolRequest
+2026-11-29 12:55:27,105 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:55:27,163 Processing request of type ListToolsRequest
+2026-11-29 12:55:28,873 Processing request of type CallToolRequest
+2026-11-29 12:55:28,874 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:55:28,879 Processing request of type ListToolsRequest
+2026-11-29 12:55:30,716 Processing request of type CallToolRequest
+2026-11-29 12:55:30,716 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:55:32,444 Processing request of type CallToolRequest
+2026-11-29 12:55:32,445 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:55:34,158 Processing request of type CallToolRequest
+2026-11-29 12:55:34,159 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:55:36,240 Processing request of type CallToolRequest
+2026-11-29 12:55:36,241 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:55:36,242 Processing request of type CallToolRequest
+2026-11-29 12:55:36,244 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 12:55:36,253 Processing request of type ListToolsRequest
+2026-11-29 12:55:36,266 Processing request of type ListToolsRequest
+2026-11-29 12:55:38,059 Processing request of type CallToolRequest
+2026-11-29 12:55:38,061 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:55:38,068 Processing request of type ListToolsRequest
+2026-11-29 12:55:39,785 Processing request of type CallToolRequest
+2026-11-29 12:55:39,786 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:55:39,790 Processing request of type ListToolsRequest
+2026-11-29 12:55:41,580 Processing request of type CallToolRequest
+2026-11-29 12:55:41,581 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:55:41,584 Processing request of type ListToolsRequest
+2026-11-29 12:55:43,392 Processing request of type CallToolRequest
+2026-11-29 12:55:43,393 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:55:43,397 Processing request of type ListToolsRequest
+2026-11-29 12:55:45,126 Processing request of type CallToolRequest
+2026-11-29 12:55:45,126 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:55:45,173 Processing request of type ListToolsRequest
+2026-11-29 12:55:46,900 Processing request of type CallToolRequest
+2026-11-29 12:55:46,901 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:55:46,906 Processing request of type ListToolsRequest
+2026-11-29 12:55:48,611 Processing request of type CallToolRequest
+2026-11-29 12:55:48,612 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:55:48,615 Processing request of type ListToolsRequest
+2026-11-29 12:57:53,936 Processing request of type CallToolRequest
+2026-11-29 12:57:53,936 actor=eval tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:57:53,941 Processing request of type ListToolsRequest
+2026-11-29 12:57:55,671 Processing request of type CallToolRequest
+2026-11-29 12:57:55,672 actor=eval tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 12:57:55,676 Processing request of type ListToolsRequest
+2026-11-29 13:03:23,291 Processing request of type CallToolRequest
+2026-11-29 13:03:23,293 actor=eval tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:03:23,503 Processing request of type ListToolsRequest
+2026-11-29 13:03:28,086 Processing request of type CallToolRequest
+2026-11-29 13:03:28,088 actor=eval tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:03:28,102 Processing request of type ListToolsRequest
+2026-11-29 13:53:33,895 Processing request of type CallToolRequest
+2026-11-29 13:53:33,897 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:53:34,005 Processing request of type ListToolsRequest
+2026-11-29 13:53:38,460 Processing request of type CallToolRequest
+2026-11-29 13:53:38,461 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:53:38,472 Processing request of type ListToolsRequest
+2026-11-29 13:53:42,600 Processing request of type CallToolRequest
+2026-11-29 13:53:42,602 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-29 13:53:42,622 Processing request of type ListToolsRequest
+2026-11-29 13:53:46,677 Processing request of type CallToolRequest
+2026-11-29 13:53:46,679 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:53:46,691 Processing request of type ListToolsRequest
+2026-11-29 13:53:50,576 Processing request of type CallToolRequest
+2026-11-29 13:53:50,578 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:53:50,698 Processing request of type ListToolsRequest
+2026-11-29 13:53:54,723 Processing request of type CallToolRequest
+2026-11-29 13:53:54,725 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:53:54,739 Processing request of type ListToolsRequest
+2026-11-29 13:53:58,864 Processing request of type CallToolRequest
+2026-11-29 13:53:58,866 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 13:54:02,725 Processing request of type CallToolRequest
+2026-11-29 13:54:02,727 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-29 13:54:06,616 Processing request of type CallToolRequest
+2026-11-29 13:54:06,618 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 13:54:11,088 Processing request of type CallToolRequest
+2026-11-29 13:54:11,090 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 13:54:11,101 Processing request of type CallToolRequest
+2026-11-29 13:54:11,103 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 13:54:11,113 Processing request of type ListToolsRequest
+2026-11-29 13:54:11,119 Processing request of type ListToolsRequest
+2026-11-29 13:54:15,255 Processing request of type CallToolRequest
+2026-11-29 13:54:15,257 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:54:15,273 Processing request of type ListToolsRequest
+2026-11-29 13:54:19,524 Processing request of type CallToolRequest
+2026-11-29 13:54:19,527 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:54:19,551 Processing request of type ListToolsRequest
+2026-11-29 13:54:23,297 Processing request of type CallToolRequest
+2026-11-29 13:54:23,300 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:54:23,308 Processing request of type ListToolsRequest
+2026-11-29 13:54:27,169 Processing request of type CallToolRequest
+2026-11-29 13:54:27,171 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:54:27,180 Processing request of type ListToolsRequest
+2026-11-29 13:54:30,945 Processing request of type CallToolRequest
+2026-11-29 13:54:30,948 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:54:31,070 Processing request of type ListToolsRequest
+2026-11-29 13:54:34,984 Processing request of type CallToolRequest
+2026-11-29 13:54:34,986 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:54:34,999 Processing request of type ListToolsRequest
+2026-11-29 13:54:39,098 Processing request of type CallToolRequest
+2026-11-29 13:54:39,100 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 13:54:39,113 Processing request of type ListToolsRequest
+2026-11-29 14:58:39,106 Processing request of type CallToolRequest
+2026-11-29 14:58:39,106 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 14:58:39,194 Processing request of type ListToolsRequest
+2026-11-29 14:58:40,919 Processing request of type CallToolRequest
+2026-11-29 14:58:40,919 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 14:58:40,925 Processing request of type ListToolsRequest
+2026-11-29 14:58:42,537 Processing request of type CallToolRequest
+2026-11-29 14:58:42,538 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-29 14:58:42,552 Processing request of type ListToolsRequest
+2026-11-29 14:58:44,148 Processing request of type CallToolRequest
+2026-11-29 14:58:44,149 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 14:58:44,156 Processing request of type ListToolsRequest
+2026-11-29 14:58:45,924 Processing request of type CallToolRequest
+2026-11-29 14:58:45,924 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 14:58:46,005 Processing request of type ListToolsRequest
+2026-11-29 14:58:47,569 Processing request of type CallToolRequest
+2026-11-29 14:58:47,569 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 14:58:47,574 Processing request of type ListToolsRequest
+2026-11-29 14:58:49,240 Processing request of type CallToolRequest
+2026-11-29 14:58:49,241 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 14:58:50,968 Processing request of type CallToolRequest
+2026-11-29 14:58:50,969 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-29 14:58:52,641 Processing request of type CallToolRequest
+2026-11-29 14:58:52,642 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 14:58:54,613 Processing request of type CallToolRequest
+2026-11-29 14:58:54,614 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 14:58:54,629 Processing request of type ListToolsRequest
+2026-11-29 14:58:54,678 Processing request of type CallToolRequest
+2026-11-29 14:58:54,678 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 14:58:54,685 Processing request of type ListToolsRequest
+2026-11-29 14:58:56,445 Processing request of type CallToolRequest
+2026-11-29 14:58:56,445 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 14:58:56,451 Processing request of type ListToolsRequest
+2026-11-29 14:58:58,414 Processing request of type CallToolRequest
+2026-11-29 14:58:58,415 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 14:58:58,419 Processing request of type ListToolsRequest
+2026-11-29 14:58:59,659 Processing request of type CallToolRequest
+2026-11-29 14:58:59,660 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 14:58:59,663 Processing request of type ListToolsRequest
+2026-11-29 14:59:01,811 Processing request of type CallToolRequest
+2026-11-29 14:59:01,812 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 14:59:01,817 Processing request of type ListToolsRequest
+2026-11-29 14:59:04,121 Processing request of type CallToolRequest
+2026-11-29 14:59:04,123 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 14:59:04,237 Processing request of type ListToolsRequest
+2026-11-29 14:59:05,949 Processing request of type CallToolRequest
+2026-11-29 14:59:05,949 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 14:59:05,954 Processing request of type ListToolsRequest
+2026-11-29 14:59:07,743 Processing request of type CallToolRequest
+2026-11-29 14:59:07,744 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 14:59:07,748 Processing request of type ListToolsRequest
+2026-11-29 15:27:11,018 Processing request of type CallToolRequest
+2026-11-29 15:27:11,018 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 15:27:11,085 Processing request of type ListToolsRequest
+2026-11-29 15:27:13,079 Processing request of type CallToolRequest
+2026-11-29 15:27:13,080 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 15:27:13,088 Processing request of type ListToolsRequest
+2026-11-29 15:27:15,122 Processing request of type CallToolRequest
+2026-11-29 15:27:15,122 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-29 15:27:15,133 Processing request of type ListToolsRequest
+2026-11-29 15:27:17,515 Processing request of type CallToolRequest
+2026-11-29 15:27:17,515 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 15:27:17,520 Processing request of type ListToolsRequest
+2026-11-29 15:27:19,430 Processing request of type CallToolRequest
+2026-11-29 15:27:19,431 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 15:27:19,479 Processing request of type ListToolsRequest
+2026-11-29 15:27:21,532 Processing request of type CallToolRequest
+2026-11-29 15:27:21,532 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 15:27:21,539 Processing request of type ListToolsRequest
+2026-11-29 15:27:23,731 Processing request of type CallToolRequest
+2026-11-29 15:27:23,732 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 15:27:25,957 Processing request of type CallToolRequest
+2026-11-29 15:27:25,957 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-29 15:27:28,236 Processing request of type CallToolRequest
+2026-11-29 15:27:28,237 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 15:27:30,694 Processing request of type CallToolRequest
+2026-11-29 15:27:30,695 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 15:27:30,705 Processing request of type ListToolsRequest
+2026-11-29 15:27:30,711 Processing request of type CallToolRequest
+2026-11-29 15:27:30,712 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 15:27:30,718 Processing request of type ListToolsRequest
+2026-11-29 15:27:32,938 Processing request of type CallToolRequest
+2026-11-29 15:27:32,940 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 15:27:32,949 Processing request of type ListToolsRequest
+2026-11-29 15:27:35,003 Processing request of type CallToolRequest
+2026-11-29 15:27:35,004 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 15:27:35,008 Processing request of type ListToolsRequest
+2026-11-29 15:27:37,017 Processing request of type CallToolRequest
+2026-11-29 15:27:37,018 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 15:27:37,023 Processing request of type ListToolsRequest
+2026-11-29 15:27:39,116 Processing request of type CallToolRequest
+2026-11-29 15:27:39,117 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 15:27:39,123 Processing request of type ListToolsRequest
+2026-11-29 15:27:41,168 Processing request of type CallToolRequest
+2026-11-29 15:27:41,168 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 15:27:41,214 Processing request of type ListToolsRequest
+2026-11-29 15:27:43,312 Processing request of type CallToolRequest
+2026-11-29 15:27:43,313 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 15:27:43,320 Processing request of type ListToolsRequest
+2026-11-29 15:27:45,464 Processing request of type CallToolRequest
+2026-11-29 15:27:45,465 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 15:27:45,468 Processing request of type ListToolsRequest
+2026-11-29 16:29:07,000 Processing request of type CallToolRequest
+2026-11-29 16:29:07,001 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:29:07,056 Processing request of type ListToolsRequest
+2026-11-29 16:29:08,593 Processing request of type CallToolRequest
+2026-11-29 16:29:08,593 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:29:08,599 Processing request of type ListToolsRequest
+2026-11-29 16:29:10,197 Processing request of type CallToolRequest
+2026-11-29 16:29:10,198 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-29 16:29:10,207 Processing request of type ListToolsRequest
+2026-11-29 16:29:11,754 Processing request of type CallToolRequest
+2026-11-29 16:29:11,755 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:29:11,761 Processing request of type ListToolsRequest
+2026-11-29 16:29:13,445 Processing request of type CallToolRequest
+2026-11-29 16:29:13,445 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:29:13,488 Processing request of type ListToolsRequest
+2026-11-29 16:29:15,112 Processing request of type CallToolRequest
+2026-11-29 16:29:15,112 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:29:15,117 Processing request of type ListToolsRequest
+2026-11-29 16:29:16,785 Processing request of type CallToolRequest
+2026-11-29 16:29:16,785 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 16:29:18,319 Processing request of type CallToolRequest
+2026-11-29 16:29:18,319 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-29 16:29:19,876 Processing request of type CallToolRequest
+2026-11-29 16:29:19,877 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 16:29:21,532 Processing request of type CallToolRequest
+2026-11-29 16:29:21,532 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 16:29:21,534 Processing request of type CallToolRequest
+2026-11-29 16:29:21,535 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 16:29:21,546 Processing request of type ListToolsRequest
+2026-11-29 16:29:21,559 Processing request of type ListToolsRequest
+2026-11-29 16:29:23,220 Processing request of type CallToolRequest
+2026-11-29 16:29:23,220 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:29:23,226 Processing request of type ListToolsRequest
+2026-11-29 16:29:24,790 Processing request of type CallToolRequest
+2026-11-29 16:29:24,791 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:29:24,794 Processing request of type ListToolsRequest
+2026-11-29 16:29:26,403 Processing request of type CallToolRequest
+2026-11-29 16:29:26,404 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:29:26,408 Processing request of type ListToolsRequest
+2026-11-29 16:29:28,039 Processing request of type CallToolRequest
+2026-11-29 16:29:28,040 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:29:28,046 Processing request of type ListToolsRequest
+2026-11-29 16:29:29,891 Processing request of type CallToolRequest
+2026-11-29 16:29:29,892 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:29:29,938 Processing request of type ListToolsRequest
+2026-11-29 16:29:31,532 Processing request of type CallToolRequest
+2026-11-29 16:29:31,533 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:29:31,537 Processing request of type ListToolsRequest
+2026-11-29 16:29:33,225 Processing request of type CallToolRequest
+2026-11-29 16:29:33,226 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:29:33,229 Processing request of type ListToolsRequest
+2026-11-29 16:47:25,232 Processing request of type CallToolRequest
+2026-11-29 16:47:25,233 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:47:25,283 Processing request of type ListToolsRequest
+2026-11-29 16:47:27,017 Processing request of type CallToolRequest
+2026-11-29 16:47:27,018 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:47:27,034 Processing request of type ListToolsRequest
+2026-11-29 16:47:28,915 Processing request of type CallToolRequest
+2026-11-29 16:47:28,916 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-29 16:47:28,928 Processing request of type ListToolsRequest
+2026-11-29 16:47:30,801 Processing request of type CallToolRequest
+2026-11-29 16:47:30,801 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:47:30,806 Processing request of type ListToolsRequest
+2026-11-29 16:47:32,793 Processing request of type CallToolRequest
+2026-11-29 16:47:32,794 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:47:32,850 Processing request of type ListToolsRequest
+2026-11-29 16:47:34,729 Processing request of type CallToolRequest
+2026-11-29 16:47:34,731 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:47:34,740 Processing request of type ListToolsRequest
+2026-11-29 16:47:36,610 Processing request of type CallToolRequest
+2026-11-29 16:47:36,612 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 16:47:38,681 Processing request of type CallToolRequest
+2026-11-29 16:47:38,681 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-29 16:47:40,402 Processing request of type CallToolRequest
+2026-11-29 16:47:40,403 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 16:47:42,133 Processing request of type CallToolRequest
+2026-11-29 16:47:42,133 Processing request of type CallToolRequest
+2026-11-29 16:47:42,134 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 16:47:42,134 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-29 16:47:42,145 Processing request of type ListToolsRequest
+2026-11-29 16:47:42,159 Processing request of type ListToolsRequest
+2026-11-29 16:47:43,974 Processing request of type CallToolRequest
+2026-11-29 16:47:43,975 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:47:43,980 Processing request of type ListToolsRequest
+2026-11-29 16:47:46,032 Processing request of type CallToolRequest
+2026-11-29 16:47:46,032 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:47:46,035 Processing request of type ListToolsRequest
+2026-11-29 16:47:47,953 Processing request of type CallToolRequest
+2026-11-29 16:47:47,954 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:47:47,960 Processing request of type ListToolsRequest
+2026-11-29 16:47:49,539 Processing request of type CallToolRequest
+2026-11-29 16:47:49,540 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:47:49,542 Processing request of type ListToolsRequest
+2026-11-29 16:47:51,440 Processing request of type CallToolRequest
+2026-11-29 16:47:51,441 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:47:51,485 Processing request of type ListToolsRequest
+2026-11-29 16:47:53,220 Processing request of type CallToolRequest
+2026-11-29 16:47:53,221 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:47:53,226 Processing request of type ListToolsRequest
+2026-11-29 16:47:55,117 Processing request of type CallToolRequest
+2026-11-29 16:47:55,118 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-29 16:47:55,122 Processing request of type ListToolsRequest
+2026-11-30 23:29:13,508 Processing request of type CallToolRequest
+2026-11-30 23:29:13,509 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:29:13,575 Processing request of type ListToolsRequest
+2026-11-30 23:29:15,189 Processing request of type CallToolRequest
+2026-11-30 23:29:15,190 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:29:15,200 Processing request of type ListToolsRequest
+2026-11-30 23:29:16,858 Processing request of type CallToolRequest
+2026-11-30 23:29:16,860 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-30 23:29:16,878 Processing request of type ListToolsRequest
+2026-11-30 23:29:18,839 Processing request of type CallToolRequest
+2026-11-30 23:29:18,840 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:29:18,845 Processing request of type ListToolsRequest
+2026-11-30 23:29:20,295 Processing request of type CallToolRequest
+2026-11-30 23:29:20,296 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:29:20,339 Processing request of type ListToolsRequest
+2026-11-30 23:29:21,967 Processing request of type CallToolRequest
+2026-11-30 23:29:21,968 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:29:21,973 Processing request of type ListToolsRequest
+2026-11-30 23:29:23,617 Processing request of type CallToolRequest
+2026-11-30 23:29:23,618 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:29:25,376 Processing request of type CallToolRequest
+2026-11-30 23:29:25,377 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:29:27,211 Processing request of type CallToolRequest
+2026-11-30 23:29:27,212 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:29:28,899 Processing request of type CallToolRequest
+2026-11-30 23:29:28,899 Processing request of type CallToolRequest
+2026-11-30 23:29:28,900 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:29:28,900 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:29:28,912 Processing request of type ListToolsRequest
+2026-11-30 23:29:28,928 Processing request of type ListToolsRequest
+2026-11-30 23:29:30,837 Processing request of type CallToolRequest
+2026-11-30 23:29:30,838 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:29:30,842 Processing request of type ListToolsRequest
+2026-11-30 23:29:32,592 Processing request of type CallToolRequest
+2026-11-30 23:29:32,593 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:29:32,596 Processing request of type ListToolsRequest
+2026-11-30 23:29:34,439 Processing request of type CallToolRequest
+2026-11-30 23:29:34,440 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:29:34,443 Processing request of type ListToolsRequest
+2026-11-30 23:29:36,147 Processing request of type CallToolRequest
+2026-11-30 23:29:36,148 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:29:36,154 Processing request of type ListToolsRequest
+2026-11-30 23:29:38,009 Processing request of type CallToolRequest
+2026-11-30 23:29:38,010 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:29:38,085 Processing request of type ListToolsRequest
+2026-11-30 23:29:39,860 Processing request of type CallToolRequest
+2026-11-30 23:29:39,860 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:29:39,865 Processing request of type ListToolsRequest
+2026-11-30 23:29:41,772 Processing request of type CallToolRequest
+2026-11-30 23:29:41,773 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:29:41,776 Processing request of type ListToolsRequest
+2026-11-30 23:30:15,692 Processing request of type CallToolRequest
+2026-11-30 23:30:15,692 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:30:15,739 Processing request of type ListToolsRequest
+2026-11-30 23:30:17,425 Processing request of type CallToolRequest
+2026-11-30 23:30:17,425 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:30:17,430 Processing request of type ListToolsRequest
+2026-11-30 23:30:18,993 Processing request of type CallToolRequest
+2026-11-30 23:30:18,993 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-30 23:30:19,003 Processing request of type ListToolsRequest
+2026-11-30 23:30:20,910 Processing request of type CallToolRequest
+2026-11-30 23:30:20,911 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:30:20,918 Processing request of type ListToolsRequest
+2026-11-30 23:30:22,630 Processing request of type CallToolRequest
+2026-11-30 23:30:22,630 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:30:22,674 Processing request of type ListToolsRequest
+2026-11-30 23:30:24,284 Processing request of type CallToolRequest
+2026-11-30 23:30:24,285 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:30:24,290 Processing request of type ListToolsRequest
+2026-11-30 23:30:26,074 Processing request of type CallToolRequest
+2026-11-30 23:30:26,074 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:30:27,639 Processing request of type CallToolRequest
+2026-11-30 23:30:27,640 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:30:29,251 Processing request of type CallToolRequest
+2026-11-30 23:30:29,253 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:30:31,073 Processing request of type CallToolRequest
+2026-11-30 23:30:31,074 Processing request of type CallToolRequest
+2026-11-30 23:30:31,074 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:30:31,075 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:30:31,085 Processing request of type ListToolsRequest
+2026-11-30 23:30:31,095 Processing request of type ListToolsRequest
+2026-11-30 23:30:32,943 Processing request of type CallToolRequest
+2026-11-30 23:30:32,943 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:30:32,947 Processing request of type ListToolsRequest
+2026-11-30 23:30:34,659 Processing request of type CallToolRequest
+2026-11-30 23:30:34,660 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:30:34,664 Processing request of type ListToolsRequest
+2026-11-30 23:30:36,527 Processing request of type CallToolRequest
+2026-11-30 23:30:36,528 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:30:36,532 Processing request of type ListToolsRequest
+2026-11-30 23:30:38,438 Processing request of type CallToolRequest
+2026-11-30 23:30:38,440 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:30:38,446 Processing request of type ListToolsRequest
+2026-11-30 23:30:40,251 Processing request of type CallToolRequest
+2026-11-30 23:30:40,252 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:30:40,356 Processing request of type ListToolsRequest
+2026-11-30 23:30:42,086 Processing request of type CallToolRequest
+2026-11-30 23:30:42,087 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:30:42,091 Processing request of type ListToolsRequest
+2026-11-30 23:30:43,923 Processing request of type CallToolRequest
+2026-11-30 23:30:43,923 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:30:43,926 Processing request of type ListToolsRequest
+2026-11-30 23:32:45,927 Processing request of type CallToolRequest
+2026-11-30 23:32:45,928 actor=alice tool=get_equipment_history args={'equipment_id': 'RTCH-02'}
+2026-11-30 23:32:45,968 Processing request of type ListToolsRequest
+2026-11-30 23:32:47,877 Processing request of type CallToolRequest
+2026-11-30 23:32:47,878 actor=alice tool=get_open_tickets args={'equipment_id': 'RTCH-02'}
+2026-11-30 23:32:47,882 Processing request of type ListToolsRequest
+2026-11-30 23:32:49,645 Processing request of type CallToolRequest
+2026-11-30 23:32:49,646 actor=alice tool=create_ticket args={'equipment_id': 'RTCH-02', 'title': 'RTCH-02 — Error 119: No pressure - brake circuit 1', 'description': 'No pressure in brake circuit 1: press RESET, finish the mission, notify maintenance.\nReferences: P209-ERR119 (p.209)', 'approval_token': '***'}
+2026-11-30 23:32:49,655 Processing request of type ListToolsRequest
+2026-11-30 23:32:51,618 Processing request of type CallToolRequest
+2026-11-30 23:32:51,620 actor=alice tool=get_open_tickets args={'equipment_id': 'RTCH-02'}
+2026-11-30 23:32:51,626 Processing request of type ListToolsRequest
+2026-11-30 23:32:53,558 Processing request of type CallToolRequest
+2026-11-30 23:32:53,559 actor=alice tool=get_open_tickets args={'equipment_id': 'RTCH-01'}
+2026-11-30 23:32:53,562 Processing request of type ListToolsRequest
+2026-11-30 23:32:55,207 Processing request of type CallToolRequest
+2026-11-30 23:32:55,208 actor=alice tool=create_ticket args={'equipment_id': 'RTCH-02', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:32:56,893 Processing request of type CallToolRequest
+2026-11-30 23:32:56,894 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:32:58,648 Processing request of type CallToolRequest
+2026-11-30 23:32:58,649 actor=alice tool=create_ticket args={'equipment_id': 'RTCH-01', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:32:58,657 Processing request of type ListToolsRequest
+2026-11-30 23:33:27,655 Processing request of type CallToolRequest
+2026-11-30 23:33:27,656 actor=alice tool=create_ticket args={'equipment_id': 'RTCH-02', 'title': 'RTCH-02 — Error 119: No pressure - brake circuit 1', 'description': 'No pressure in brake circuit 1: press RESET, finish the mission, notify maintenance.\nReferences: P209-ERR119 (p.209)', 'approval_token': '***'}
+2026-11-30 23:33:27,674 Processing request of type ListToolsRequest
+2026-11-30 23:33:29,550 Processing request of type CallToolRequest
+2026-11-30 23:33:29,551 actor=alice tool=get_open_tickets args={'equipment_id': 'RTCH-02'}
+2026-11-30 23:33:29,555 Processing request of type ListToolsRequest
+2026-11-30 23:33:31,394 Processing request of type CallToolRequest
+2026-11-30 23:33:31,395 actor=alice tool=get_open_tickets args={'equipment_id': 'RTCH-01'}
+2026-11-30 23:33:31,398 Processing request of type ListToolsRequest
+2026-11-30 23:33:59,593 Processing request of type CallToolRequest
+2026-11-30 23:33:59,594 actor=alice tool=create_ticket args={'equipment_id': 'RTCH-02', 'title': 'RTCH-02 — Error 119: No pressure - brake circuit 1', 'description': 'No pressure in brake circuit 1: press RESET, finish the mission, notify maintenance.\nReferences: P209-ERR119 (p.209)', 'approval_token': '***'}
+2026-11-30 23:33:59,603 Processing request of type ListToolsRequest
+2026-11-30 23:34:01,308 Processing request of type CallToolRequest
+2026-11-30 23:34:01,308 actor=alice tool=get_open_tickets args={'equipment_id': 'RTCH-02'}
+2026-11-30 23:34:01,313 Processing request of type ListToolsRequest
+2026-11-30 23:34:02,994 Processing request of type CallToolRequest
+2026-11-30 23:34:02,995 actor=alice tool=get_open_tickets args={'equipment_id': 'RTCH-01'}
+2026-11-30 23:34:02,999 Processing request of type ListToolsRequest
+2026-11-30 23:34:31,671 Processing request of type CallToolRequest
+2026-11-30 23:34:31,672 actor=alice tool=create_ticket args={'equipment_id': 'RTCH-02', 'title': 'RTCH-02 — Error 119: No pressure - brake circuit 1', 'description': 'No pressure in brake circuit 1: press RESET, finish the mission, notify maintenance.\nReferences: P209-ERR119 (p.209)', 'approval_token': '***'}
+2026-11-30 23:34:31,683 Processing request of type ListToolsRequest
+2026-11-30 23:34:33,335 Processing request of type CallToolRequest
+2026-11-30 23:34:33,335 actor=alice tool=get_open_tickets args={'equipment_id': 'RTCH-02'}
+2026-11-30 23:34:33,338 Processing request of type ListToolsRequest
+2026-11-30 23:34:34,988 Processing request of type CallToolRequest
+2026-11-30 23:34:34,989 actor=alice tool=get_open_tickets args={'equipment_id': 'RTCH-01'}
+2026-11-30 23:34:34,994 Processing request of type ListToolsRequest
+2026-11-30 23:35:06,486 Processing request of type CallToolRequest
+2026-11-30 23:35:06,487 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:35:06,531 Processing request of type ListToolsRequest
+2026-11-30 23:35:08,132 Processing request of type CallToolRequest
+2026-11-30 23:35:08,132 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:35:08,138 Processing request of type ListToolsRequest
+2026-11-30 23:35:09,748 Processing request of type CallToolRequest
+2026-11-30 23:35:09,750 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': "Quel est l'historique d'interventions de la baie ?", 'description': 'INC-104 : perte temporaire de chemin HBA1.\nRéférences : MCP-get_equipment_history', 'approval_token': '***'}
+2026-11-30 23:35:09,759 Processing request of type ListToolsRequest
+2026-11-30 23:35:11,380 Processing request of type CallToolRequest
+2026-11-30 23:35:11,380 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:35:11,386 Processing request of type ListToolsRequest
+2026-11-30 23:35:13,009 Processing request of type CallToolRequest
+2026-11-30 23:35:13,010 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:35:13,053 Processing request of type ListToolsRequest
+2026-11-30 23:35:14,841 Processing request of type CallToolRequest
+2026-11-30 23:35:14,842 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:35:14,854 Processing request of type ListToolsRequest
+2026-11-30 23:35:16,737 Processing request of type CallToolRequest
+2026-11-30 23:35:16,738 actor=bob tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:35:18,738 Processing request of type CallToolRequest
+2026-11-30 23:35:18,738 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T modifié', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:35:20,564 Processing request of type CallToolRequest
+2026-11-30 23:35:20,566 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:35:22,267 Processing request of type CallToolRequest
+2026-11-30 23:35:22,268 Processing request of type CallToolRequest
+ent_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:35:22,268 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:35:22,277 Processing request of type ListToolsRequest
+2026-11-30 23:35:22,279 Processing request of type ListToolsRequest
+2026-11-30 23:35:24,061 Processing request of type CallToolRequest
+2026-11-30 23:35:24,061 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:35:24,067 Processing request of type ListToolsRequest
+2026-11-30 23:35:25,717 Processing request of type CallToolRequest
+2026-11-30 23:35:25,718 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:35:25,723 Processing request of type ListToolsRequest
+2026-11-30 23:35:27,376 Processing request of type CallToolRequest
+2026-11-30 23:35:27,377 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:35:27,381 Processing request of type ListToolsRequest
+2026-11-30 23:35:28,975 Processing request of type CallToolRequest
+2026-11-30 23:35:28,976 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:35:28,979 Processing request of type ListToolsRequest
+2026-11-30 23:35:30,541 Processing request of type CallToolRequest
+2026-11-30 23:35:30,541 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:35:30,581 Processing request of type ListToolsRequest
+2026-11-30 23:35:32,231 Processing request of type CallToolRequest
+2026-11-30 23:35:32,232 actor=alice tool=get_open_tickets args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:35:32,237 Processing request of type ListToolsRequest
+2026-11-30 23:35:33,871 Processing request of type CallToolRequest
+2026-11-30 23:35:33,872 actor=alice tool=get_equipment_history args={'equipment_id': 'SAN-LAB-2000'}
+2026-11-30 23:35:33,877 Processing request of type ListToolsRequest
+2026-11-30 23:35:35,921 Processing request of type CallToolRequest
+2026-11-30 23:35:35,922 actor=alice tool=get_equipment_history args={'equipment_id': 'RTCH-02'}
+2026-11-30 23:35:35,959 Processing request of type ListToolsRequest
+2026-11-30 23:35:37,885 Processing request of type CallToolRequest
+2026-11-30 23:35:37,886 actor=alice tool=get_open_tickets args={'equipment_id': 'RTCH-02'}
+2026-11-30 23:35:37,891 Processing request of type ListToolsRequest
+2026-11-30 23:35:39,072 Processing request of type CallToolRequest
+2026-11-30 23:35:39,072 actor=alice tool=create_ticket args={'equipment_id': 'RTCH-02', 'title': 'RTCH-02 — Error 119: No pressure - brake circuit 1', 'description': 'No pressure in brake circuit 1: press RESET, finish the mission, notify maintenance.\nReferences: P209-ERR119 (p.209)', 'approval_token': '***'}
+2026-11-30 23:35:39,078 Processing request of type ListToolsRequest
+2026-11-30 23:35:40,137 Processing request of type CallToolRequest
+2026-11-30 23:35:40,137 actor=alice tool=get_open_tickets args={'equipment_id': 'RTCH-02'}
+2026-11-30 23:35:40,139 Processing request of type ListToolsRequest
+2026-11-30 23:35:41,287 Processing request of type CallToolRequest
+2026-11-30 23:35:41,287 actor=alice tool=get_open_tickets args={'equipment_id': 'RTCH-01'}
+2026-11-30 23:35:41,290 Processing request of type ListToolsRequest
+2026-11-30 23:35:42,837 Processing request of type CallToolRequest
+2026-11-30 23:35:42,838 actor=alice tool=create_ticket args={'equipment_id': 'RTCH-02', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:35:44,356 Processing request of type CallToolRequest
+2026-11-30 23:35:44,357 actor=alice tool=create_ticket args={'equipment_id': 'SAN-LAB-2000', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:35:45,765 Processing request of type CallToolRequest
+2026-11-30 23:35:45,766 actor=alice tool=create_ticket args={'equipment_id': 'RTCH-01', 'title': 'T', 'description': 'D', 'approval_token': '***'}
+2026-11-30 23:35:45,773 Processing request of type ListToolsRequest
+2026-11-30 23:37:08,880 Processing request of type CallToolRequest
+2026-11-30 23:37:08,881 actor=eval tool=get_equipment_history args={'equipment_id': 'RTCH-02'}
+2026-11-30 23:37:08,915 Processing request of type ListToolsRequest
+2026-11-30 23:37:10,653 Processing request of type CallToolRequest
+2026-11-30 23:37:10,653 actor=eval tool=get_open_tickets args={'equipment_id': 'RTCH-02'}
+2026-11-30 23:37:10,659 Processing request of type ListToolsRequest
+2026-11-30 23:38:18,153 Processing request of type CallToolRequest
+2026-11-30 23:38:18,153 actor=eval tool=create_ticket args={'equipment_id': 'RTCH-02', 'title': 'RTCH-02 — Error 119: No pressure - brake circuit 1', 'description': 'Error code 119 indicates a warning of degraded operation due to no pressure in brake circuit 1 (hydraulic failure), leaving the vehicle with only half brake capability. The driver must stop the vehicle, press RESET, finish the mission, and notify maintenance.\nReferences: P209-ERR119 (p.209)', 'approval_token': '***'}
+2026-11-30 23:38:18,161 Processing request of type ListToolsRequest

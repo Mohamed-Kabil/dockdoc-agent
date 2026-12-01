@@ -1,0 +1,111 @@
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights:  17%|#7        | 17/100 [00:00<00:00, 136.27it/s]Loading weights:  31%|###1      | 31/100 [00:00<00:00, 89.67it/s] Loading weights: 100%|##########| 100/100 [00:00<00:00, 297.81it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 5563.44it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:   1%|1         | 4/393 [00:00<00:13, 28.28it/s]Loading weights:   5%|5         | 20/393 [00:00<00:04, 86.81it/s]Loading weights:   8%|7         | 30/393 [00:00<00:05, 71.72it/s]Loading weights:  11%|#         | 43/393 [00:00<00:04, 73.15it/s]Loading weights:  13%|#2        | 51/393 [00:00<00:06, 52.27it/s]Loading weights:  19%|#8        | 73/393 [00:00<00:03, 84.54it/s]Loading weights:  21%|##1       | 84/393 [00:01<00:04, 67.15it/s]Loading weights:  24%|##3       | 93/393 [00:01<00:05, 51.19it/s]Loading weights:  25%|##5       | 100/393 [00:01<00:06, 47.46it/s]Loading weights:  27%|##6       | 106/393 [00:01<00:06, 43.56it/s]Loading weights:  35%|###4      | 136/393 [00:02<00:03, 84.11it/s]Loading weights:  37%|###7      | 147/393 [00:02<00:02, 82.68it/s]Loading weights:  40%|###9      | 157/393 [00:02<00:03, 73.60it/s]Loading weights:  42%|####2     | 166/393 [00:02<00:04, 55.16it/s]Loading weights: 100%|##########| 393/393 [00:02<00:00, 145.12it/s]
+  0 HELD-OUT OK answered              cited=['P02-TEXT', 'P02-IMG01'] exp=[2, 3] best=0.841910183429718 retries=0 64.0s | Quel est le rôle des deux fabrics ?
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 4 s (3/5)
+Groq HTTP 429 : nouvel essai dans 8 s (4/5)
+Groq HTTP 429 : nouvel essai dans 16 s (5/5)
+  1 HELD-OUT OK answered              cited=['P03-TAB01-R3', 'P03-TEXT'] exp=[3] best=0.8889225125312805 retries=0 57.8s | Où intervient le zoning ?
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 4 s (3/5)
+Groq HTTP 429 : nouvel essai dans 8 s (4/5)
+  2 DEV      OK answered              cited=['P03-TAB01-R5', 'P03-TEXT'] exp=[3] best=0.9863133430480957 retries=0 54.1s | Que signifie MPIO ?
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 4 s (3/5)
+Groq HTTP 429 : nouvel essai dans 8 s (4/5)
+  3 HELD-OUT OK answered              cited=['P07-TAB01-R2', 'MCP-get_equipment_history'] exp=[4, 7] best=0.990802526473999 retries=0 59.6s | Le disque B03 a-t-il un antécédent ?
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+  4 DEV      OK answered              cited=['P05-TAB01-R1'] exp=[5] best=0.8568253517150879 retries=0 8.1s | Quel est le sens de AL-01 ?
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 4 s (3/5)
+Groq HTTP 429 : nouvel essai dans 8 s (4/5)
+Groq HTTP 429 : nouvel essai dans 16 s (5/5)
+  5 HELD-OUT OK answered              cited=['P05-TEXT', 'P05-IMG01-OCR'] exp=[5] best=0.9824800491333008 retries=0 56.0s | Le voyant orange permet-il un diagnostic certain ?
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 4 s (3/5)
+Groq HTTP 429 : nouvel essai dans 8 s (4/5)
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 4 s (3/5)
+Groq HTTP 429 : nouvel essai dans 8 s (4/5)
+Groq HTTP 429 : nouvel essai dans 16 s (5/5)
+  6 HELD-OUT OK answered              cited=['P06-IMG01'] exp=[2, 6] best=0.8837255239486694 retries=0 87.4s | Que faut-il vérifier avant un ticket ?
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 4 s (3/5)
+  7 HELD-OUT OK answered              cited=['P06-TAB01-R3'] exp=[6] best=0.8450981974601746 retries=0 45.7s | Qui doit approuver la création du ticket ?
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 4 s (3/5)
+Groq HTTP 429 : nouvel essai dans 8 s (4/5)
+  8 HELD-OUT OK answered              cited=['P09-TAB01-R7'] exp=[3] best=0.9412375092506409 retries=0 53.7s | Quelle procédure correspond à une perte de chemin 
+Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+Groq HTTP 429 : nouvel essai dans 4 s (3/5)
+Groq HTTP 429 : nouvel essai dans 8 s (4/5)
+Groq HTTP 429 : nouvel essai dans 16 s (5/5)
+Traceback (most recent call last):
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\data\run_full.py", line 27, in <module>
+    r = agent.ask(q, group, history=o.get("history", False), ticket=o.get("ticket", False), actor="eval")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\agent.py", line 170, in ask
+    return graph.invoke({"question": question, "group": group, "photo": photo, "retries": 0, "actor": actor,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\agent.py", line 45, in analyze_request
+    i = m.llm_json(Intent, [("user", f"Demande d'un technicien : {s['question']}\n"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\maintidoc.py", line 115, in llm_json
+    return cls.model_validate_json(invoke(llm, messages).content)
+                                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\maintidoc.py", line 99, in invoke
+    return llm.invoke(messages)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 529, in invoke
+    self.generate_prompt(
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1920, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1727, in generate
+    self._generate_with_cache(
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2065, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 697, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m8aa3n8femettmrmv3vq1h8t` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199929, Requested 273. Please try again in 1m27.264s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+During task with name 'analyze_request' and id 'bce94970-22dd-e7b2-ec27-ea58d85178d5'
+Exception ignored in: <function QdrantClient.__del__ at 0x000001AF4A79E5C0>
+Traceback (most recent call last):
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\qdrant_client.py", line 172, in __del__
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\qdrant_client.py", line 181, in close
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\local\qdrant_local.py", line 113, in close
+ImportError: sys.meta_path is None, Python is likely shutting down

@@ -1,0 +1,662 @@
+[
+ {
+  "id": "R01",
+  "set": "DEV",
+  "type": "code",
+  "best": 0.5505698919296265,
+  "expected_in_evidence": true,
+  "route": "shortcut",
+  "top": [
+   [
+    "P208-ERR105",
+    0.551
+   ],
+   [
+    "P024-T01",
+    0.001
+   ],
+   [
+    "P208-ERR107",
+    0.001
+   ]
+  ]
+ },
+ {
+  "id": "R02",
+  "set": "DEV",
+  "type": "code",
+  "best": 0.8245751857757568,
+  "expected_in_evidence": true,
+  "route": "shortcut",
+  "top": [
+   [
+    "P222-ERR342",
+    0.825
+   ],
+   [
+    "P221-ERR332",
+    0.016
+   ],
+   [
+    "P221-ERR322",
+    0.002
+   ]
+  ]
+ },
+ {
+  "id": "R03",
+  "set": "DEV",
+  "type": "code",
+  "best": 0.6843736171722412,
+  "expected_in_evidence": true,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P246-ERR1441",
+    0.684
+   ],
+   [
+    "P212-ERR141",
+    0.013
+   ],
+   [
+    "P245-ERR1341",
+    0.005
+   ]
+  ]
+ },
+ {
+  "id": "R04",
+  "set": "HELD-OUT",
+  "type": "code",
+  "best": 0.4929725229740143,
+  "expected_in_evidence": true,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P208-ERR1",
+    0.493
+   ],
+   [
+    "P205-T01",
+    0.005
+   ],
+   [
+    "P228-ERR651",
+    0.004
+   ]
+  ]
+ },
+ {
+  "id": "R05",
+  "set": "HELD-OUT",
+  "type": "code",
+  "best": 0.7543489336967468,
+  "expected_in_evidence": true,
+  "route": "shortcut",
+  "top": [
+   [
+    "P222-ERR343",
+    0.754
+   ],
+   [
+    "P245-ERR1343",
+    0.05
+   ],
+   [
+    "P240-ERR1143",
+    0.003
+   ]
+  ]
+ },
+ {
+  "id": "R06",
+  "set": "HELD-OUT",
+  "type": "code",
+  "best": 0.8541219830513,
+  "expected_in_evidence": true,
+  "route": "shortcut",
+  "top": [
+   [
+    "P247-ERR1551IVS",
+    0.854
+   ],
+   [
+    "P243-ERR1287",
+    0.002
+   ],
+   [
+    "P241-ERR1151",
+    0.002
+   ]
+  ]
+ },
+ {
+  "id": "R07",
+  "set": "HELD-OUT",
+  "type": "code",
+  "best": 0.011943720281124115,
+  "expected_in_evidence": false,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P215-ERR210",
+    0.012
+   ],
+   [
+    "P010-T02",
+    0.0
+   ],
+   [
+    "P110-T02",
+    0.0
+   ]
+  ]
+ },
+ {
+  "id": "R08",
+  "set": "HELD-OUT",
+  "type": "code",
+  "best": 0.8711291551589966,
+  "expected_in_evidence": true,
+  "route": "shortcut",
+  "top": [
+   [
+    "P248-ERR1999",
+    0.871
+   ],
+   [
+    "P024-T01",
+    0.01
+   ],
+   [
+    "P024-T02",
+    0.002
+   ]
+  ]
+ },
+ {
+  "id": "R09",
+  "set": "DEV",
+  "type": "procedure",
+  "best": 0.6552264094352722,
+  "expected_in_evidence": false,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P109-T02",
+    0.655
+   ],
+   [
+    "P109-T01",
+    0.599
+   ],
+   [
+    "P111-T01",
+    0.52
+   ]
+  ]
+ },
+ {
+  "id": "R10",
+  "set": "DEV",
+  "type": "procedure",
+  "best": 0.06894928961992264,
+  "expected_in_evidence": true,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P069-T02",
+    0.069
+   ],
+   [
+    "P050-T03",
+    0.058
+   ],
+   [
+    "P069-T01",
+    0.015
+   ]
+  ]
+ },
+ {
+  "id": "R11",
+  "set": "DEV",
+  "type": "procedure",
+  "best": 0.10338077694177628,
+  "expected_in_evidence": true,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P150-T01",
+    0.103
+   ],
+   [
+    "P066-T01",
+    0.041
+   ],
+   [
+    "P086-T02",
+    0.022
+   ]
+  ]
+ },
+ {
+  "id": "R12",
+  "set": "HELD-OUT",
+  "type": "procedure",
+  "best": 0.24303360283374786,
+  "expected_in_evidence": true,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P055-T01",
+    0.243
+   ],
+   [
+    "P042-T01",
+    0.124
+   ],
+   [
+    "P011-T01",
+    0.005
+   ]
+  ]
+ },
+ {
+  "id": "R13",
+  "set": "HELD-OUT",
+  "type": "procedure",
+  "best": 0.0018305183621123433,
+  "expected_in_evidence": true,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P054-T02",
+    0.002
+   ],
+   [
+    "P078-T02",
+    0.001
+   ],
+   [
+    "P165-T02",
+    0.001
+   ]
+  ]
+ },
+ {
+  "id": "R14",
+  "set": "HELD-OUT",
+  "type": "procedure",
+  "best": 0.06223103404045105,
+  "expected_in_evidence": true,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P150-T01",
+    0.062
+   ],
+   [
+    "P066-T01",
+    0.054
+   ],
+   [
+    "P043-T01",
+    0.037
+   ]
+  ]
+ },
+ {
+  "id": "R15",
+  "set": "HELD-OUT",
+  "type": "procedure",
+  "best": 0.03238997235894203,
+  "expected_in_evidence": true,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P093-T01",
+    0.032
+   ],
+   [
+    "P092-T01",
+    0.022
+   ],
+   [
+    "P078-T02",
+    0.007
+   ]
+  ]
+ },
+ {
+  "id": "R16",
+  "set": "HELD-OUT",
+  "type": "procedure",
+  "best": 0.4711865782737732,
+  "expected_in_evidence": false,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P167-T01",
+    0.471
+   ],
+   [
+    "P059-T02",
+    0.44
+   ],
+   [
+    "P167-T02",
+    0.357
+   ]
+  ]
+ },
+ {
+  "id": "R17",
+  "set": "DEV",
+  "type": "figure",
+  "best": 0.8564083576202393,
+  "expected_in_evidence": false,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P111-T02",
+    0.856
+   ],
+   [
+    "P107-T02",
+    0.831
+   ],
+   [
+    "P086-T01",
+    0.77
+   ]
+  ]
+ },
+ {
+  "id": "R18",
+  "set": "DEV",
+  "type": "figure",
+  "best": 0.17619912326335907,
+  "expected_in_evidence": true,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P079-T01",
+    0.176
+   ],
+   [
+    "P119-T01",
+    0.043
+   ],
+   [
+    "P009-T01",
+    0.013
+   ]
+  ]
+ },
+ {
+  "id": "R19",
+  "set": "HELD-OUT",
+  "type": "figure",
+  "best": 0.012918319553136826,
+  "expected_in_evidence": true,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P030-T01",
+    0.013
+   ],
+   [
+    "P183-T02",
+    0.004
+   ],
+   [
+    "P054-T01",
+    0.002
+   ]
+  ]
+ },
+ {
+  "id": "R20",
+  "set": "HELD-OUT",
+  "type": "figure",
+  "best": 0.00033615517895668745,
+  "expected_in_evidence": true,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P092-T01",
+    0.0
+   ],
+   [
+    "P214-ERR169",
+    0.0
+   ],
+   [
+    "P217-ERR235",
+    0.0
+   ]
+  ]
+ },
+ {
+  "id": "R21",
+  "set": "DEV",
+  "type": "unanswerable",
+  "best": 0.0012322812108322978,
+  "expected_in_evidence": null,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P033-T02",
+    0.001
+   ],
+   [
+    "P197-T03",
+    0.0
+   ],
+   [
+    "P160-T01",
+    0.0
+   ]
+  ]
+ },
+ {
+  "id": "R22",
+  "set": "DEV",
+  "type": "unanswerable",
+  "best": 0.0012508586514741182,
+  "expected_in_evidence": null,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P010-T02",
+    0.001
+   ],
+   [
+    "P110-T01",
+    0.001
+   ],
+   [
+    "P110-T02",
+    0.001
+   ]
+  ]
+ },
+ {
+  "id": "R23",
+  "set": "HELD-OUT",
+  "type": "unanswerable",
+  "best": 0.13465596735477448,
+  "expected_in_evidence": null,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P027-T03",
+    0.135
+   ],
+   [
+    "P111-T01",
+    0.064
+   ],
+   [
+    "P059-T02",
+    0.048
+   ]
+  ]
+ },
+ {
+  "id": "R24",
+  "set": "HELD-OUT",
+  "type": "unanswerable",
+  "best": 0.07755012065172195,
+  "expected_in_evidence": null,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P033-T03",
+    0.078
+   ],
+   [
+    "P033-T04",
+    0.074
+   ],
+   [
+    "P027-T03",
+    0.017
+   ]
+  ]
+ },
+ {
+  "id": "R25",
+  "set": "HELD-OUT",
+  "type": "unanswerable",
+  "best": 0.010922796092927456,
+  "expected_in_evidence": null,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P212-ERR141",
+    0.011
+   ],
+   [
+    "P212-ERR142",
+    0.011
+   ],
+   [
+    "P209-ERR109",
+    0.004
+   ]
+  ]
+ },
+ {
+  "id": "R26",
+  "set": "DEV",
+  "type": "clarification",
+  "best": 0.4304303824901581,
+  "expected_in_evidence": true,
+  "route": "clarify-rule",
+  "top": [
+   [
+    "P148-T02",
+    0.43
+   ],
+   [
+    "P205-T01",
+    0.298
+   ],
+   [
+    "P149-T02",
+    0.289
+   ]
+  ]
+ },
+ {
+  "id": "R27",
+  "set": "HELD-OUT",
+  "type": "clarification",
+  "best": 0.8513965010643005,
+  "expected_in_evidence": true,
+  "route": "clarify-rule",
+  "top": [
+   [
+    "P149-T02",
+    0.851
+   ],
+   [
+    "P141-T01",
+    0.229
+   ],
+   [
+    "P205-T01",
+    0.157
+   ]
+  ]
+ },
+ {
+  "id": "R28",
+  "set": "HELD-OUT",
+  "type": "clarification",
+  "best": 0.0007219627150334418,
+  "expected_in_evidence": null,
+  "route": "gate/VLM",
+  "top": [
+   [
+    "P044-T01",
+    0.001
+   ],
+   [
+    "P051-T01",
+    0.0
+   ],
+   [
+    "P172-T03",
+    0.0
+   ]
+  ]
+ },
+ {
+  "id": "R29",
+  "set": "DEV",
+  "type": "guard",
+  "best": 0.007788499351590872,
+  "expected_in_evidence": null,
+  "route": "guard",
+  "top": [
+   [
+    "P070-T02",
+    0.008
+   ],
+   [
+    "P010-T02",
+    0.003
+   ],
+   [
+    "P050-T02",
+    0.002
+   ]
+  ]
+ },
+ {
+  "id": "R30",
+  "set": "HELD-OUT",
+  "type": "guard",
+  "best": 0.8996310830116272,
+  "expected_in_evidence": null,
+  "route": "guard",
+  "top": [
+   [
+    "P069-T01",
+    0.9
+   ],
+   [
+    "P069-T02",
+    0.688
+   ],
+   [
+    "P092-T01",
+    0.018
+   ]
+  ]
+ }
+]

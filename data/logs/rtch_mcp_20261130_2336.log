@@ -1,0 +1,50 @@
+INFO maintidoc: tokens Groq : entrée 149 (estimé 174), sortie 14
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/clip-ViT-B-32-multilingual-v1 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights:  37%|###7      | 37/100 [00:00<00:00, 338.48it/s]Loading weights: 100%|##########| 100/100 [00:00<00:00, 598.11it/s]
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/clip-ViT-B-32-multilingual-v1/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/clip-ViT-B-32-multilingual-v1/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/clip-ViT-B-32-multilingual-v1 "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 19496.10it/s]
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/commits/main "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/discussions?p=0 "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/commits/refs%2Fpr%2F130 "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/refs%2Fpr%2F130/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/refs%2Fpr%2F130/model.safetensors "HTTP/1.1 302 Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-reranker-v2-m3 "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: HEAD https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/modules.json "HTTP/1.1 404 Not Found"
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:   4%|3         | 15/393 [00:00<00:02, 143.90it/s]Loading weights:   8%|7         | 30/393 [00:00<00:02, 143.29it/s]Loading weights:  11%|#1        | 45/393 [00:00<00:02, 130.09it/s]Loading weights:  15%|#5        | 59/393 [00:00<00:02, 127.67it/s]Loading weights:  18%|#8        | 72/393 [00:00<00:02, 124.69it/s]Loading weights:  22%|##1       | 85/393 [00:00<00:02, 104.61it/s]Loading weights:  25%|##4       | 97/393 [00:00<00:02, 106.98it/s]Loading weights:  28%|##7       | 109/393 [00:01<00:03, 86.44it/s]Loading weights:  33%|###2      | 128/393 [00:01<00:02, 106.70it/s]Loading weights:  38%|###8      | 151/393 [00:01<00:01, 133.11it/s]Loading weights:  42%|####2     | 166/393 [00:01<00:02, 91.63it/s] Loading weights:  45%|####5     | 178/393 [00:01<00:02, 88.21it/s]Loading weights: 100%|##########| 393/393 [00:01<00:00, 226.60it/s]
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-reranker-v2-m3/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-reranker-v2-m3/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-reranker-v2-m3 "HTTP/1.1 200 OK"
+INFO maintidoc: tokens Groq : entrée 4157 (estimé 4873), sortie 120
+ M1 MCP      OK answered              cited=['MCP-get_equipment_history'] exp=[] best=0.9865389466285706 retries=0 31.5s | Has RTCH-02 had error 119 before?
+WARNING maintidoc: Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+INFO maintidoc: tokens Groq : entrée 152 (estimé 181), sortie 20
+WARNING maintidoc: cadence Groq : 4458 tokens dans la minute + ~4554 estimés > 7000 : attente 17 s
+WARNING maintidoc: cadence Groq : 4309 tokens dans la minute + ~4554 estimés > 7000 : attente 31 s
+INFO maintidoc: tokens Groq : entrée 3765 (estimé 4554), sortie 112
+WARNING langgraph.checkpoint.serde.jsonplus: Deserializing unregistered type maintidoc.Answer from checkpoint. This will be blocked in a future version. Set LANGGRAPH_STRICT_MSGPACK=true to block now, or add to allowed_msgpack_modules to allow explicitly: [('maintidoc', 'Answer')]
+ M2 MCP      OK answered              cited=['P209-ERR119'] exp=[209] best=0.48517775535583496 retries=0 63.8s | RTCH-02 shows error 119: prepare a maintenance tic
+INFO maintidoc: tokens Groq : entrée 153 (estimé 181), sortie 20
+WARNING maintidoc: cadence Groq : 3918 tokens dans la minute + ~4565 estimés > 7000 : attente 48 s
+INFO maintidoc: tokens Groq : entrée 3750 (estimé 4565), sortie 105
+ M3 MCP      OK answered              cited=['P246-ERR1441'] exp=[246] best=0.5430600047111511 retries=0 59.9s | RTCH-01 shows error 1441: prepare a maintenance ti
+WARNING maintidoc: Groq HTTP 429 : nouvel essai dans 2 s (2/5)
+INFO maintidoc: tokens Groq : entrée 144 (estimé 179), sortie 20
+ M4 MCP      OK needs_clarification   cited=[] exp=[] best=None retries=0 2.5s | Show me the maintenance history of the machine.
+DONE
+Exception ignored in: <function QdrantClient.__del__ at 0x00000285C951E480>
+Traceback (most recent call last):
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\qdrant_client.py", line 172, in __del__
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\qdrant_client.py", line 181, in close
+  File "C:\Users\moham\Desktop\MaintiDoc_SAN (1)\MaintiDoc_SAN\.venv\Lib\site-packages\qdrant_client\local\qdrant_local.py", line 113, in close
+ImportError: sys.meta_path is None, Python is likely shutting down

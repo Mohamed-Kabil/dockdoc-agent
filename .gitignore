@@ -1,0 +1,11 @@
+﻿.env
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+qdrant_data/
+backup_*/
+app_backup_*.py
+data/*
+!data/*.py
+!data/logs/

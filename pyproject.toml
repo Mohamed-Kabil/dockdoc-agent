@@ -1,0 +1,26 @@
+[project]
+name = "maintidoc"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pymupdf",
+    "pillow",
+    "streamlit",
+    "sentence-transformers",
+    "qdrant-client",
+    "rapidocr-onnxruntime>=1.4.4",
+    "langgraph>=1.2.24",
+    "langchain-ollama>=1.2.0",
+    "mcp<2",
+    "langchain-groq>=1.2.1",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+norecursedirs = ["backup_*", ".venv", "data"]
